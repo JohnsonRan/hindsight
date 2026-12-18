@@ -1,0 +1,14 @@
+{
+  "version": "1.3.3-fork.54-slim",
+  "release_tag": "downstream/v1.3.3-r54",
+  "inputs": {
+    "upstream": "e5856fcd084e2774ea1d1e48cfff17c05003300e",
+    "ci": "34c4966ac64e581e114380c1538b0b96332e250b",
+    "patches": [
+      {
+        "branch": "feat/openai-streaming",
+        "sha": "f75d7c8ea242abf0fb5da2dcd65d7a9ef018db12"
+      }
+    ]
+  }
+}
