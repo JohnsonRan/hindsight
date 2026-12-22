@@ -16,6 +16,7 @@ env:
 
 jobs:
   release-python-packages:
+    if: github.repository == 'vectorize-io/hindsight'
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
@@ -143,6 +144,7 @@ jobs:
         retention-days: 1
 
   release-typescript-client:
+    if: github.repository == 'vectorize-io/hindsight'
     runs-on: ubuntu-latest
     environment: npm
 
@@ -192,6 +194,7 @@ jobs:
         retention-days: 1
 
   release-hindsight-all-npm:
+    if: github.repository == 'vectorize-io/hindsight'
     runs-on: ubuntu-latest
     environment: npm
 
@@ -241,6 +244,7 @@ jobs:
         retention-days: 1
 
   release-control-plane:
+    if: github.repository == 'vectorize-io/hindsight'
     runs-on: ubuntu-latest
     environment: npm
 
@@ -303,6 +307,7 @@ jobs:
         retention-days: 1
 
   release-rust-cli:
+    if: github.repository == 'vectorize-io/hindsight'
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
@@ -390,6 +395,7 @@ jobs:
         retention-days: 1
 
   release-docker-images:
+    if: github.repository == 'vectorize-io/hindsight'
     name: Release Docker (${{ matrix.image_name }}${{ matrix.tag_suffix }})
     runs-on: ubuntu-latest
     permissions:
@@ -538,6 +544,7 @@ jobs:
           --certificate-oidc-issuer https://token.actions.githubusercontent.com
 
   release-helm-chart:
+    if: github.repository == 'vectorize-io/hindsight'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -571,6 +578,7 @@ jobs:
         retention-days: 1
 
   create-github-release:
+    if: github.repository == 'vectorize-io/hindsight'
     runs-on: ubuntu-latest
     needs: [release-python-packages, release-typescript-client, release-hindsight-all-npm, release-control-plane, release-rust-cli, release-docker-images, release-helm-chart]
     permissions:
