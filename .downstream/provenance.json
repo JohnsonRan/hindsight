@@ -1,0 +1,14 @@
+{
+  "version": "1.4.1-fork.59-slim",
+  "release_tag": "downstream/v1.4.1-r59",
+  "inputs": {
+    "upstream": "77f3f739374da1060f92cf525295173f62c29e09",
+    "ci": "34c4966ac64e581e114380c1538b0b96332e250b",
+    "patches": [
+      {
+        "branch": "feat/openai-streaming",
+        "sha": "f75d7c8ea242abf0fb5da2dcd65d7a9ef018db12"
+      }
+    ]
+  }
+}
